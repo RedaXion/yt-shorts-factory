@@ -11,7 +11,7 @@ from src.email_reporter import send_email_report
 from src.ideas_bank import generate_500_ideas, pop_next_unused_idea
 from src.pipeline import produce_series
 from src.viral_curator import curate_and_publish_best
-from src.youtube_uploader import upload_pending_episodes
+from src.youtube_uploader import get_youtube_service, upload_pending_episodes
 
 
 def main() -> int:
@@ -57,6 +57,9 @@ def main() -> int:
     # Comando: report
     p_rep = sub.add_parser("report", help="Agente de Reportes: envía correo con vistas, rendimiento y tendencias")
     p_rep.add_argument("--dry-run", action="store_true")
+
+    # Comando: auth-youtube
+    sub.add_parser("auth-youtube", help="Autoriza tu canal de YouTube y genera credentials/youtube_token.json sin subir videos")
 
     args = parser.parse_args()
     settings = Settings()
@@ -133,6 +136,11 @@ def main() -> int:
     if args.command == "report":
         res = send_email_report(db=db, settings=settings, dry_run=args.dry_run)
         print(json.dumps(res, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "auth-youtube":
+        get_youtube_service(settings)
+        print(f"¡Canal autorizado! Token guardado en: {settings.youtube_token_file}")
         return 0
 
     return 1
