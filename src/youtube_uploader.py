@@ -13,23 +13,13 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 def compute_next_publish_slots(
     count: int, settings: Settings, start_from: Optional[datetime] = None
 ) -> List[str]:
-    """Calcula fechas UTC futuras (ISO 8601) para programar Partes 1, 2 y 3 automáticamente."""
-    local_tz = timezone(timedelta(hours=settings.timezone_offset_hours))
-    now_local = start_from.astimezone(local_tz) if start_from else datetime.now(local_tz)
-
-    first_slot = now_local.replace(
-        hour=settings.daily_publish_hour,
-        minute=settings.daily_publish_minute,
-        second=0,
-        microsecond=0,
-    )
-    if first_slot <= now_local + timedelta(minutes=15):
-        first_slot += timedelta(days=1)
+    """Calcula fechas UTC futuras cercanas (desde +15 min) para que cada ganador se publique rápido."""
+    now_utc = start_from.astimezone(timezone.utc) if start_from else datetime.now(timezone.utc)
+    first_slot = now_utc + timedelta(minutes=15)
 
     slots: List[str] = []
     for idx in range(count):
-        slot_local = first_slot + timedelta(hours=settings.parts_gap_hours * idx)
-        slot_utc = slot_local.astimezone(timezone.utc)
+        slot_utc = first_slot + timedelta(hours=3 * idx)
         slots.append(slot_utc.strftime("%Y-%m-%dT%H:%M:%SZ"))
     return slots
 

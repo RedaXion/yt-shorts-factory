@@ -39,14 +39,14 @@ jobs:
 
       - name: Produce candidates, run Viral Curator AI & upload winner to YouTube
         env:
-          STORY_PROVIDER: ${{ secrets.STORY_PROVIDER || 'pollinations' }}
+          STORY_PROVIDER: ${{ secrets.STORY_PROVIDER || 'gemini' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          IMAGE_PROVIDER: ${{ secrets.IMAGE_PROVIDER || 'gemini' }}
+          IMAGE_PROVIDER: ${{ secrets.IMAGE_PROVIDER || 'auto' }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           TTS_PROVIDER: edge_tts
-          COUNT: ${{ github.event.inputs.candidates || secrets.HOURLY_COUNT || '4' }}
+          COUNT: ${{ github.event.inputs.candidates || '2' }}
         run: python main.py cloud-cycle --candidates "$COUNT" --top 1
 
       - name: Archive generated MP4s as build artifacts (2 days)

@@ -51,12 +51,10 @@ def regenerate_single_scene_image(
     base_seed = int(hashlib.sha256(character_sheet.encode("utf-8")).hexdigest()[:8], 16) % 100000
     seed = base_seed + scene.scene_number * 13 + seed_offset
 
-    if settings.image_provider == "gemini":
-        ok = _generate_gemini_image(prompt, out_path, settings.gemini_api_key)
-        if not ok and settings.cloudflare_account_id and settings.cloudflare_api_token:
-            ok = _generate_cloudflare_image(prompt, out_path, settings.cloudflare_account_id, settings.cloudflare_api_token, steps=8)
+    if settings.image_provider in ("auto", "gemini"):
+        ok = _generate_auto_image(prompt, seed, out_path, settings)
         if not ok:
-            raise RuntimeError("No se pudo regenerar la escena con Gemini ni Cloudflare.")
+            raise RuntimeError("No se pudo regenerar la escena en ningún proveedor IA.")
     elif settings.image_provider == "cloudflare":
         ok = _generate_cloudflare_image(
             prompt, out_path, settings.cloudflare_account_id, settings.cloudflare_api_token
@@ -128,31 +126,39 @@ def _generate_pollinations_image(prompt: str, seed: int, out_path: Path, api_key
 
 
 def _generate_gemini_image(prompt: str, out_path: Path, api_key: str) -> bool:
-    """Genera ilustración estilo Nano Banana / Gemini Imagen con altísima consistencia."""
+    """Genera ilustración estilo Nano Banana / Gemini 2.5 Flash Image si la cuenta tiene cuota."""
     if not api_key:
         return False
-    models = ["gemini-2.0-flash-exp-image-generation", "gemini-2.5-flash-image-preview"]
-    for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        payload = {
-            "contents": [{"parts": [{"text": f"Generate a vertical 9:16 image: {prompt}"}]}],
-            "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]},
-        }
-        try:
-            resp = requests.post(url, json=payload, timeout=75)
-            if resp.status_code == 200:
-                parts = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                for p in parts:
-                    inline = p.get("inlineData") or p.get("inline_data")
-                    if inline and inline.get("data"):
-                        _save_vertical_image(base64.b64decode(inline["data"]), out_path)
-                        return True
-        except Exception:
-            pass
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key={api_key}"
+    payload = {
+        "contents": [{"parts": [{"text": f"Generate a vertical 9:16 image: {prompt}"}]}],
+        "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]},
+    }
+    try:
+        resp = requests.post(url, json=payload, timeout=75)
+        if resp.status_code == 200:
+            parts = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            for p in parts:
+                inline = p.get("inlineData") or p.get("inline_data")
+                if inline and inline.get("data"):
+                    _save_vertical_image(base64.b64decode(inline["data"]), out_path)
+                    return True
+    except Exception:
+        pass
     return False
 
 
-def _generate_cloudflare_image(prompt: str, out_path: Path, account_id: str, api_token: str, steps: int = 8) -> bool:
+def _generate_auto_image(prompt: str, seed: int, out_path: Path, settings: Settings) -> bool:
+    """Cascada inteligente: Gemini Image -> Cloudflare FLUX (4 steps, rinde 2x) -> Pollinations Flux."""
+    if settings.gemini_api_key and _generate_gemini_image(prompt, out_path, settings.gemini_api_key):
+        return True
+    if settings.cloudflare_account_id and settings.cloudflare_api_token:
+        if _generate_cloudflare_image(prompt, out_path, settings.cloudflare_account_id, settings.cloudflare_api_token, steps=4):
+            return True
+    return _generate_pollinations_image(prompt, seed, out_path, api_key=settings.pollinations_api_key)
+
+
+def _generate_cloudflare_image(prompt: str, out_path: Path, account_id: str, api_token: str, steps: int = 6) -> bool:
     if not account_id or not api_token:
         raise RuntimeError("Faltan CLOUDFLARE_ACCOUNT_ID o CLOUDFLARE_API_TOKEN en .env")
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/@cf/black-forest-labs/flux-1-schnell"
@@ -277,14 +283,9 @@ def generate_episode_visuals(
             image_paths.append(out_path)
             continue
 
-        if settings.image_provider == "gemini":
-            print(f"   -> Escena {scene.scene_number}/{len(episode.scenes)}: generando ilustración IA (Gemini/Nano Banana)...", flush=True)
-            generated = _generate_gemini_image(prompt, out_path, settings.gemini_api_key)
-            if not generated and settings.cloudflare_account_id and settings.cloudflare_api_token:
-                print("      (respaldo automático a Cloudflare FLUX 8-steps...)", flush=True)
-                generated = _generate_cloudflare_image(
-                    prompt, out_path, settings.cloudflare_account_id, settings.cloudflare_api_token, steps=8
-                )
+        if settings.image_provider in ("auto", "gemini"):
+            print(f"   -> Escena {scene.scene_number}/{len(episode.scenes)}: generando ilustración IA (auto: Gemini/Cloudflare/Pollinations)...", flush=True)
+            generated = _generate_auto_image(prompt, seed, out_path, settings)
             if not generated:
                 raise RuntimeError(f"No se pudo generar la imagen IA de la escena {scene.scene_number}.")
         elif settings.image_provider == "cloudflare":
