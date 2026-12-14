@@ -1,0 +1,37 @@
+name: YouTube Analytics Email Report (Every 6 Hours)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Cada 6 horas, todos los días (cámbialo a "0 23 * * *" si prefieres 1 vez al día)
+  workflow_dispatch:
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore YouTube credentials
+        env:
+          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          mkdir -p credentials
+          echo "$YOUTUBE_CLIENT_SECRET_JSON" > credentials/client_secret.json
+          echo "$YOUTUBE_TOKEN_JSON" > credentials/youtube_token.json
+
+      - name: Send Email Report
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '587' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python main.py report

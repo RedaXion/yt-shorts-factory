@@ -1,0 +1,44 @@
+name: Viral Curator & YouTube Upload (Every 3 Hours)
+
+on:
+  schedule:
+    - cron: "15 */3 * * *" # Cada 3 horas, todos los días
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  curate-and-upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore YouTube OAuth credentials from Secrets
+        env:
+          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          mkdir -p credentials
+          echo "$YOUTUBE_CLIENT_SECRET_JSON" > credentials/client_secret.json
+          echo "$YOUTUBE_TOKEN_JSON" > credentials/youtube_token.json
+
+      - name: Run Viral Curator Agent & Upload Winner
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python main.py curate --top 1
+
+      - name: Commit updated DB
+        run: |
+          git config user.name "YT Shorts Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/factory.db
+          git diff --staged --quiet || git commit -m "chore: curated and uploaded top viral Short"
+          git push

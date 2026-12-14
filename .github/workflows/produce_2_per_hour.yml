@@ -1,0 +1,52 @@
+name: Produce 4-5 Viral Shorts Per Hour
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Cada hora, todos los días
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+
+      - name: Produce 4-5 candidate Shorts from 500-idea bank
+        env:
+          STORY_PROVIDER: ${{ secrets.STORY_PROVIDER || 'pollinations' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IMAGE_PROVIDER: ${{ secrets.IMAGE_PROVIDER || 'gemini' }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          TTS_PROVIDER: edge_tts
+          HOURLY_COUNT: ${{ secrets.HOURLY_COUNT || '4' }}
+        run: python main.py produce-hourly --count "$HOURLY_COUNT"
+
+      - name: Upload rendered candidates as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidates-${{ github.run_id }}
+          path: output/*.mp4
+          retention-days: 2
+
+      - name: Commit updated DB and 500-ideas tracker
+        run: |
+          git config user.name "YT Shorts Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/factory.db data/ideas_500.json
+          git diff --staged --quiet || git commit -m "chore: produced hourly viral candidates"
+          git push

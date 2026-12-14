@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials/
+output/
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+data/cron.log
+data/studio_project.json
+.DS_Store

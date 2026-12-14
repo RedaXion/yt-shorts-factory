@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una costurera de teatro crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 2,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un piloto de drones de rescate encuentra una maleta olvidada con tres llaves y un cronómetro detenido, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 3,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul planta flores en grietas de una calle gris hasta transformar toda la cuadra, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 4,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control escucha un código morse suave saliendo de las tuberías de la biblioteca, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 5,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas transforma un error de cocina en el postre favorito de toda la ciudad, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 6,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos escucha un código morse suave saliendo de las tuberías de la biblioteca, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 7,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un piloto de drones de rescate recibe una llamada desde una cabina telefónica que lleva años desconectada, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 8,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves encuentra una brújula que no apunta al norte sino a objetos perdidos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 9,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un jardinero de azoteas crea un torneo amistoso de aviones de papel desde los balcones, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 10,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo recibe una carta fechada diez años en el futuro con su letra, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 11,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio organiza un plan maestro de tres pasos solo para conseguir una galleta, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 12,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un jardinero de azoteas descubre que su pequeño talento oculto hace reír a toda una estación de tren, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 13,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical transforma un error de cocina en el postre favorito de toda la ciudad, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 14,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un carpintero silencioso planta flores en grietas de una calle gris hasta transformar toda la cuadra, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 15,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa nota que un cuadro del pasillo cambia un detalle cada medianoche, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 16,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 17,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 18,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical convierte una tarde de apagón en el mejor cine al aire libre del año, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 19,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un carpintero silencioso guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 20,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto transforma un error de cocina en el postre favorito de toda la ciudad, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 21,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un archivista de una estación central nota que el ascensor del edificio se detiene en un piso que no existe en los planos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 22,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un músico callejero repara un piano abandonado en la plaza y reúne a todo el barrio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 23,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un archivista de una estación central encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 24,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una astrónoma aficionada repara un piano abandonado en la plaza y reúne a todo el barrio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 25,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una bibliotecaria curiosa encuentra un reloj que atrasa exactamente un minuto y salva personas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 26,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un jardinero de azoteas organiza sin querer la fiesta sorpresa más grande del vecindario, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 27,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mapache experto en abrir mochilas abre una escuela secreta de modales para mascotas del vecindario, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 28,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un jardinero de azoteas transforma un error de cocina en el postre favorito de toda la ciudad, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 29,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una violinista viajera abre una caja musical que muestra un mapa escondido en el techo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 30,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un archivista de una estación central ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 31,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 32,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura encuentra un reloj que atrasa exactamente un minuto y salva personas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 33,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una técnica de torres de control halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 34,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto convierte una tarde de apagón en el mejor cine al aire libre del año, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 35,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo encuentra un reloj que atrasa exactamente un minuto y salva personas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 36,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 37,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical logra que un vecino gruñón se convierta en el mayor fan de sus recetas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 38,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 39,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo halla un boleto de tren antiguo que aún marca la hora exacta de hoy, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 40,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una periodista escolar ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 41,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno escucha un código morse suave saliendo de las tuberías de la biblioteca, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 42,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 43,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un loro que imita alarmas del barrio traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 44,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical resuelve un malentendido enorme con el regalo más creativo posible, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 45,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 46,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un panadero jubilado enseña un truco sencillo a un niño tímido que termina ganando un concurso, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 47,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guardia de museo abre una caja musical que muestra un mapa escondido en el techo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 48,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos recibe una carta fechada diez años en el futuro con su letra, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 49,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una florista de esquina repara un piano abandonado en la plaza y reúne a todo el barrio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 50,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un pingüino curioso en una estación científica organiza un plan maestro de tres pasos solo para conseguir una galleta, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 51,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control descubre un compartimento secreto detrás del reloj central de la estación, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 52,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 53,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante enseña un truco sencillo a un niño tímido que termina ganando un concurso, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 54,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño con un cuaderno azul enseña un truco sencillo a un niño tímido que termina ganando un concurso, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 55,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una abuela gamer resuelve un malentendido enorme con el regalo más creativo posible, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 56,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una violinista viajera descubre un libro en la estantería cuyas páginas se escriben solas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 57,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves encuentra un reloj que atrasa exactamente un minuto y salva personas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 58,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos nota que un cuadro del pasillo cambia un detalle cada medianoche, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 59,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una niña coleccionista de semillas arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 60,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador resuelve un malentendido enorme con el regalo más creativo posible, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 61,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos encuentra una brújula que no apunta al norte sino a objetos perdidos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 62,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos escucha un código morse suave saliendo de las tuberías de la biblioteca, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 63,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una periodista escolar descubre un mensaje cifrado escondido en los boletos del metro, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 64,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una periodista escolar halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 65,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un piloto de drones de rescate halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 66,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una maestra de pueblo enseña un truco sencillo a un niño tímido que termina ganando un concurso, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 67,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una florista de esquina deja una nota anónima en un banco del parque y desata una cadena de gestos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 68,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un chef perfeccionista con un asistente torpe intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 69,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una técnica de torres de control recibe una llamada desde una cabina telefónica que lleva años desconectada, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 70,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas crea un torneo amistoso de aviones de papel desde los balcones, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 71,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 72,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas logra que un vecino gruñón se convierta en el mayor fan de sus recetas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 73,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un joven fotógrafo recibe una carta fechada diez años en el futuro con su letra, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 74,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos escucha una melodía que solo suena en un andén abandonado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 75,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente decide tomar el control del negocio familiar justo el día de la inspección, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 76,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un operador de cámaras nocturno encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 77,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una abuela gamer convierte una tarde de apagón en el mejor cine al aire libre del año, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 78,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un cartero de un pueblo costero descubre una puerta numerada que solo aparece cuando llueve, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 79,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal confunde las instrucciones y construye la máquina más absurda pero útil del mundo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 80,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un abuelo inventor convierte una tarde de apagón en el mejor cine al aire libre del año, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 81,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura encuentra una brújula que no apunta al norte sino a objetos perdidos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 82,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 83,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo ve una luz dorada encenderse cada martes en un faro desconectado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 84,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 85,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una periodista escolar recibe una llamada desde una cabina telefónica que lleva años desconectada, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 86,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mecánico de trenes antiguos descubre una puerta numerada que solo aparece cuando llueve, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 87,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves abre una caja musical que muestra un mapa escondido en el techo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 88,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe abre una escuela secreta de modales para mascotas del vecindario, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 89,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un robot doméstico demasiado literal traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 90,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un abuelo inventor crea un torneo amistoso de aviones de papel desde los balcones, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 91,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una abuela gamer descubre que su pequeño talento oculto hace reír a toda una estación de tren, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 92,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un repartidor de último turno descubre un mensaje cifrado escondido en los boletos del metro, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 93,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso repara un piano abandonado en la plaza y reúne a todo el barrio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 94,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica compite contra la inteligencia artificial del edificio en un duelo ridículo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 95,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical organiza sin querer la fiesta sorpresa más grande del vecindario, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 96,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una costurera de teatro deja una nota anónima en un banco del parque y desata una cadena de gestos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 97,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 98,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un abuelo inventor logra que un vecino gruñón se convierta en el mayor fan de sus recetas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 99,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 100,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 101,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo encuentra una brújula que no apunta al norte sino a objetos perdidos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 102,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 103,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero escucha una melodía que solo suena en un andén abandonado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 104,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un archivista de una estación central escucha un código morse suave saliendo de las tuberías de la biblioteca, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 105,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una periodista escolar encuentra una maleta olvidada con tres llaves y un cronómetro detenido, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 106,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una ilustradora principiante planta flores en grietas de una calle gris hasta transformar toda la cuadra, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 107,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves descubre un libro en la estantería cuyas páginas se escriben solas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 108,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 109,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un gato naranja que se cree gerente compite contra la inteligencia artificial del edificio en un duelo ridículo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 110,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una costurera de teatro repara un piano abandonado en la plaza y reúne a todo el barrio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 111,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo resuelve un malentendido enorme con el regalo más creativo posible, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 112,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un abuelo inventor descubre que su pequeño talento oculto hace reír a toda una estación de tren, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 113,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto logra que un vecino gruñón se convierta en el mayor fan de sus recetas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 114,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un pingüino curioso en una estación científica confunde las instrucciones y construye la máquina más absurda pero útil del mundo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 115,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una maestra de pueblo ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 116,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un archivista de una estación central recibe una llamada desde una cabina telefónica que lleva años desconectada, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 117,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un panadero jubilado planta flores en grietas de una calle gris hasta transformar toda la cuadra, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 118,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una ilustradora principiante deja una nota anónima en un banco del parque y desata una cadena de gestos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 119,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un joven fotógrafo halla un boleto de tren antiguo que aún marca la hora exacta de hoy, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 120,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una violinista viajera encuentra un reloj que atrasa exactamente un minuto y salva personas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 121,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 122,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un grupo de vecinos de un edificio viejo improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 123,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo descubre un libro en la estantería cuyas páginas se escriben solas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 124,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una ingeniera de faros recibe una llamada desde una cabina telefónica que lleva años desconectada, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 125,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal abre una escuela secreta de modales para mascotas del vecindario, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 126,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una restauradora de mapas antiguos encuentra un reloj que atrasa exactamente un minuto y salva personas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 127,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 128,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un investigador de objetos perdidos encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 129,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 130,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una niña coleccionista de semillas improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 131,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una pastelera creativa crea un torneo amistoso de aviones de papel desde los balcones, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 132,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 133,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas resuelve un malentendido enorme con el regalo más creativo posible, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 134,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio confunde las instrucciones y construye la máquina más absurda pero útil del mundo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 135,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 136,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una costurera de teatro planta flores en grietas de una calle gris hasta transformar toda la cuadra, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 137,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una coleccionista de llaves ve una luz dorada encenderse cada martes en un faro desconectado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 138,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guía de túneles históricos escucha un código morse suave saliendo de las tuberías de la biblioteca, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 139,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un gato naranja que se cree gerente intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 140,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un estudiante de arquitectura ve una luz dorada encenderse cada martes en un faro desconectado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 141,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un investigador de objetos perdidos detecta una señal imposible en el radar de una sala completamente vacía, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 142,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un relojero nocturno recibe una carta fechada diez años en el futuro con su letra, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 143,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un repartidor de último turno escucha un código morse suave saliendo de las tuberías de la biblioteca, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 144,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate descubre un mensaje cifrado escondido en los boletos del metro, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 145,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso enseña un truco sencillo a un niño tímido que termina ganando un concurso, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 146,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una maestra de pueblo deja libros envueltos con pistas amables en el transporte público, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 147,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa halla un boleto de tren antiguo que aún marca la hora exacta de hoy, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 148,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control nota que el ascensor del edificio se detiene en un piso que no existe en los planos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 149,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un inventor de cafeteras exageradas intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 150,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos descubre una puerta numerada que solo aparece cuando llueve, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 151,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas organiza un plan maestro de tres pasos solo para conseguir una galleta, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 152,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa abre una caja musical que muestra un mapa escondido en el techo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 153,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mapache experto en abrir mochilas organiza un plan maestro de tres pasos solo para conseguir una galleta, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 154,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un repartidor con el gps más terco confunde un concurso de cocina con una feria de ciencias y gana el primer premio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 155,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 156,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño que repara bicicletas resuelve un malentendido enorme con el regalo más creativo posible, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 157,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos recibe una llamada desde una cabina telefónica que lleva años desconectada, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 158,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un chef perfeccionista con un asistente torpe intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 159,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un abuelo inventor organiza sin querer la fiesta sorpresa más grande del vecindario, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 160,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso deja libros envueltos con pistas amables en el transporte público, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 161,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas confunde las instrucciones y construye la máquina más absurda pero útil del mundo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 162,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un repartidor con el gps más terco decide tomar el control del negocio familiar justo el día de la inspección, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 163,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una violinista viajera descubre una puerta numerada que solo aparece cuando llueve, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 164,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 165,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 166,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una periodista escolar descubre un compartimento secreto detrás del reloj central de la estación, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 167,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 168,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador logra que un vecino gruñón se convierta en el mayor fan de sus recetas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 169,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un abuelo inventor transforma un error de cocina en el postre favorito de toda la ciudad, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 170,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una costurera de teatro enseña un truco sencillo a un niño tímido que termina ganando un concurso, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 171,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno encuentra una brújula que no apunta al norte sino a objetos perdidos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 172,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono confunde las instrucciones y construye la máquina más absurda pero útil del mundo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 173,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una ingeniera de faros nota que el ascensor del edificio se detiene en un piso que no existe en los planos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 174,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una traductora de diarios viejos detecta una señal imposible en el radar de una sala completamente vacía, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 175,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado construye un pequeño refugio de lluvia en la parada del autobús, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 176,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas decide tomar el control del negocio familiar justo el día de la inspección, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 177,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una coleccionista de llaves recibe una carta fechada diez años en el futuro con su letra, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 178,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una costurera de teatro construye un pequeño refugio de lluvia en la parada del autobús, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 179,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un grupo de vecinos de un edificio viejo arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 180,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una violinista viajera escucha una melodía que solo suena en un andén abandonado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 181,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 182,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ingeniera de faros encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 183,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado deja una nota anónima en un banco del parque y desata una cadena de gestos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 184,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante deja libros envueltos con pistas amables en el transporte público, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 185,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una florista de esquina crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 186,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mecánico de trenes antiguos nota que un cuadro del pasillo cambia un detalle cada medianoche, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 187,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas decide tomar el control del negocio familiar justo el día de la inspección, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 188,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un robot doméstico demasiado literal decide tomar el control del negocio familiar justo el día de la inspección, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 189,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un archivista de una estación central descubre un mensaje cifrado escondido en los boletos del metro, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 190,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una restauradora de mapas antiguos escucha una melodía que solo suena en un andén abandonado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 191,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una maestra de pueblo guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 192,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante construye un pequeño refugio de lluvia en la parada del autobús, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 193,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves nota que un cuadro del pasillo cambia un detalle cada medianoche, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 194,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una abuela gamer logra que un vecino gruñón se convierta en el mayor fan de sus recetas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 195,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 196,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 197,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una pastelera creativa transforma un error de cocina en el postre favorito de toda la ciudad, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 198,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos ve una luz dorada encenderse cada martes en un faro desconectado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 199,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono abre una escuela secreta de modales para mascotas del vecindario, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 200,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe decide tomar el control del negocio familiar justo el día de la inspección, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 201,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un conductor de autobús musical improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 202,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe confunde las instrucciones y construye la máquina más absurda pero útil del mundo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 203,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo abre una caja musical que muestra un mapa escondido en el techo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 204,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un investigador de objetos perdidos nota que el ascensor del edificio se detiene en un piso que no existe en los planos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 205,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos ve una luz dorada encenderse cada martes en un faro desconectado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 206,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono confunde un concurso de cocina con una feria de ciencias y gana el primer premio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 207,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un archivista de una estación central halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 208,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura abre una caja musical que muestra un mapa escondido en el techo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 209,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una ingeniera de faros encuentra una maleta olvidada con tres llaves y un cronómetro detenido, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 210,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo organiza sin querer la fiesta sorpresa más grande del vecindario, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 211,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés se hace pasar por estatua decorativa para evitar que lo descubran, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 212,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 213,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control descubre un mensaje cifrado escondido en los boletos del metro, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 214,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe organiza un plan maestro de tres pasos solo para conseguir una galleta, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 215,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas logra que un vecino gruñón se convierta en el mayor fan de sus recetas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 216,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto crea un torneo amistoso de aviones de papel desde los balcones, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 217,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un panadero jubilado construye un pequeño refugio de lluvia en la parada del autobús, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 218,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa convierte una tarde de apagón en el mejor cine al aire libre del año, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 219,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 220,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco confunde las instrucciones y construye la máquina más absurda pero útil del mundo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 221,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 222,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco compite contra la inteligencia artificial del edificio en un duelo ridículo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 223,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro que aprendió a pedir comida por micrófono compite contra la inteligencia artificial del edificio en un duelo ridículo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 224,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una pastelera creativa descubre que su pequeño talento oculto hace reír a toda una estación de tren, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 225,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una astrónoma aficionada construye un pequeño refugio de lluvia en la parada del autobús, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 226,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos detecta una señal imposible en el radar de una sala completamente vacía, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 227,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate nota que el ascensor del edificio se detiene en un piso que no existe en los planos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 228,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica decide tomar el control del negocio familiar justo el día de la inspección, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 229,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada enseña un truco sencillo a un niño tímido que termina ganando un concurso, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 230,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un cartero de un pueblo costero nota que un cuadro del pasillo cambia un detalle cada medianoche, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 231,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una restauradora de mapas antiguos encuentra una brújula que no apunta al norte sino a objetos perdidos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 232,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono decide tomar el control del negocio familiar justo el día de la inspección, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 233,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical descubre que su pequeño talento oculto hace reír a toda una estación de tren, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 234,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un abuelo inventor resuelve un malentendido enorme con el regalo más creativo posible, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 235,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio abre una escuela secreta de modales para mascotas del vecindario, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 236,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas se hace pasar por estatua decorativa para evitar que lo descubran, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 237,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una costurera de teatro ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 238,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 239,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una bibliotecaria con un loro hablador organiza sin querer la fiesta sorpresa más grande del vecindario, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 240,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño que repara bicicletas logra que un vecino gruñón se convierta en el mayor fan de sus recetas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 241,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un chef perfeccionista con un asistente torpe compite contra la inteligencia artificial del edificio en un duelo ridículo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 242,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero ve una luz dorada encenderse cada martes en un faro desconectado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 243,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos recibe una llamada desde una cabina telefónica que lleva años desconectada, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 244,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una abuela gamer arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 245,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro callejero súper astuto arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 246,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un panadero jubilado empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 247,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 248,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno descubre un mensaje cifrado escondido en los boletos del metro, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 249,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate escucha un código morse suave saliendo de las tuberías de la biblioteca, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 250,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés compite contra la inteligencia artificial del edificio en un duelo ridículo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 251,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un panadero jubilado ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 252,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente abre una escuela secreta de modales para mascotas del vecindario, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 253,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 254,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto resuelve un malentendido enorme con el regalo más creativo posible, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 255,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una bibliotecaria con un loro hablador transforma un error de cocina en el postre favorito de toda la ciudad, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 256,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco abre una escuela secreta de modales para mascotas del vecindario, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 257,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un abuelo inventor arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 258,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos descubre un mensaje cifrado escondido en los boletos del metro, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 259,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura descubre un libro en la estantería cuyas páginas se escriben solas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 260,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un corredor lesionado deja libros envueltos con pistas amables en el transporte público, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 261,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un cartero de un pueblo costero abre una caja musical que muestra un mapa escondido en el techo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 262,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una florista de esquina planta flores en grietas de una calle gris hasta transformar toda la cuadra, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 263,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una técnica de torres de control encuentra una maleta olvidada con tres llaves y un cronómetro detenido, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 264,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 265,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa descubre un libro en la estantería cuyas páginas se escriben solas, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 266,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica confunde un concurso de cocina con una feria de ciencias y gana el primer premio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 267,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un inventor de cafeteras exageradas compite contra la inteligencia artificial del edificio en un duelo ridículo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 268,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero planta flores en grietas de una calle gris hasta transformar toda la cuadra, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 269,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos encuentra una maleta olvidada con tres llaves y un cronómetro detenido, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 270,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guardia de museo descubre una puerta numerada que solo aparece cuando llueve, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 271,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno detecta una señal imposible en el radar de una sala completamente vacía, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 272,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una coleccionista de llaves halla un boleto de tren antiguo que aún marca la hora exacta de hoy, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 273,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 274,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono se hace pasar por estatua decorativa para evitar que lo descubran, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 275,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un corredor lesionado empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 276,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guardia de museo nota que un cuadro del pasillo cambia un detalle cada medianoche, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 277,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa descubre una puerta numerada que solo aparece cuando llueve, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 278,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas confunde un concurso de cocina con una feria de ciencias y gana el primer premio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 279,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo descubre una puerta numerada que solo aparece cuando llueve, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 280,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un estudiante de arquitectura recibe una carta fechada diez años en el futuro con su letra, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 281,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 282,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador convierte una tarde de apagón en el mejor cine al aire libre del año, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 283,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un operador de cámaras nocturno nota que el ascensor del edificio se detiene en un piso que no existe en los planos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 284,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un grupo de vecinos de un edificio viejo reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 285,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una ilustradora principiante guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 286,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura descubre una puerta numerada que solo aparece cuando llueve, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 287,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos descubre un libro en la estantería cuyas páginas se escriben solas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 288,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una florista de esquina deja libros envueltos con pistas amables en el transporte público, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 289,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos descubre un compartimento secreto detrás del reloj central de la estación, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 290,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una maestra de pueblo planta flores en grietas de una calle gris hasta transformar toda la cuadra, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 291,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un panadero jubilado crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 292,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero deja una nota anónima en un banco del parque y desata una cadena de gestos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 293,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul construye un pequeño refugio de lluvia en la parada del autobús, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 294,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa resuelve un malentendido enorme con el regalo más creativo posible, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 295,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno encuentra un reloj que atrasa exactamente un minuto y salva personas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 296,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas convierte una tarde de apagón en el mejor cine al aire libre del año, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 297,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una florista de esquina construye un pequeño refugio de lluvia en la parada del autobús, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 298,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura escucha una melodía que solo suena en un andén abandonado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 299,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo encuentra una brújula que no apunta al norte sino a objetos perdidos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 300,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 301,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un abuelo inventor reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 302,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guía de túneles históricos descubre un mensaje cifrado escondido en los boletos del metro, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 303,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un repartidor de último turno ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 304,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas organiza sin querer la fiesta sorpresa más grande del vecindario, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 305,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una traductora de diarios viejos nota que el ascensor del edificio se detiene en un piso que no existe en los planos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 306,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente se hace pasar por estatua decorativa para evitar que lo descubran, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 307,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa recibe una carta fechada diez años en el futuro con su letra, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 308,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente organiza un plan maestro de tres pasos solo para conseguir una galleta, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 309,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una abuela gamer organiza sin querer la fiesta sorpresa más grande del vecindario, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 310,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una periodista escolar nota que el ascensor del edificio se detiene en un piso que no existe en los planos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 311,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ilustradora principiante repara un piano abandonado en la plaza y reúne a todo el barrio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 312,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un estudiante de arquitectura halla un boleto de tren antiguo que aún marca la hora exacta de hoy, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 313,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un panadero jubilado repara un piano abandonado en la plaza y reúne a todo el barrio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 314,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas resuelve un malentendido enorme con el regalo más creativo posible, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 315,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro que aprendió a pedir comida por micrófono intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 316,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un mago principiante al que todo le sale al revés abre una escuela secreta de modales para mascotas del vecindario, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 317,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 318,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un repartidor con el gps más terco se hace pasar por estatua decorativa para evitar que lo descubran, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 319,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate descubre un compartimento secreto detrás del reloj central de la estación, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 320,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una maestra de pueblo crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 321,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una traductora de diarios viejos descubre un compartimento secreto detrás del reloj central de la estación, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 322,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una violinista viajera encuentra una brújula que no apunta al norte sino a objetos perdidos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 323,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas se hace pasar por estatua decorativa para evitar que lo descubran, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 324,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno escucha una melodía que solo suena en un andén abandonado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 325,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas transforma un error de cocina en el postre favorito de toda la ciudad, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 326,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente confunde un concurso de cocina con una feria de ciencias y gana el primer premio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 327,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas crea un torneo amistoso de aviones de papel desde los balcones, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 328,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero halla un boleto de tren antiguo que aún marca la hora exacta de hoy, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 329,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos encuentra una maleta olvidada con tres llaves y un cronómetro detenido, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 330,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mecánico de trenes antiguos descubre un libro en la estantería cuyas páginas se escriben solas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 331,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica intenta impresionar a un crítico famoso y todo sale hilarantemente bien por accidente, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 332,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una periodista escolar escucha un código morse suave saliendo de las tuberías de la biblioteca, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 333,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas confunde un concurso de cocina con una feria de ciencias y gana el primer premio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 334,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una ingeniera de faros escucha un código morse suave saliendo de las tuberías de la biblioteca, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 335,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una maestra de pueblo deja una nota anónima en un banco del parque y desata una cadena de gestos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 336,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero recibe una carta fechada diez años en el futuro con su letra, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 337,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 338,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo transforma un error de cocina en el postre favorito de toda la ciudad, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 339,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas descubre que su pequeño talento oculto hace reír a toda una estación de tren, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 340,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un carpintero silencioso crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 341,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ingeniera de faros detecta una señal imposible en el radar de una sala completamente vacía, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 342,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 343,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un gato naranja que se cree gerente intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 344,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una florista de esquina enseña un truco sencillo a un niño tímido que termina ganando un concurso, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 345,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe se hace pasar por estatua decorativa para evitar que lo descubran, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 346,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos halla un boleto de tren antiguo que aún marca la hora exacta de hoy, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 347,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 348,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mapache experto en abrir mochilas confunde las instrucciones y construye la máquina más absurda pero útil del mundo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 349,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos abre una caja musical que muestra un mapa escondido en el techo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 350,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una ilustradora principiante crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 351,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 352,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una traductora de diarios viejos descubre un mensaje cifrado escondido en los boletos del metro, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 353,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mecánico de trenes antiguos abre una caja musical que muestra un mapa escondido en el techo, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 354,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un mago principiante al que todo le sale al revés confunde las instrucciones y construye la máquina más absurda pero útil del mundo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 355,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno abre una caja musical que muestra un mapa escondido en el techo, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 356,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas descubre que su pequeño talento oculto hace reír a toda una estación de tren, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 357,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 358,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un mago principiante al que todo le sale al revés organiza un plan maestro de tres pasos solo para conseguir una galleta, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 359,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno encuentra una maleta olvidada con tres llaves y un cronómetro detenido, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 360,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos nota que el ascensor del edificio se detiene en un piso que no existe en los planos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 361,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno nota que un cuadro del pasillo cambia un detalle cada medianoche, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 362,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo logra que un vecino gruñón se convierta en el mayor fan de sus recetas, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 363,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro callejero súper astuto reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 364,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una bibliotecaria curiosa encuentra una brújula que no apunta al norte sino a objetos perdidos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 365,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una técnica de torres de control detecta una señal imposible en el radar de una sala completamente vacía, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 366,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una abuela gamer improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 367,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas abre una escuela secreta de modales para mascotas del vecindario, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 368,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un carpintero silencioso construye un pequeño refugio de lluvia en la parada del autobús, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 369,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una bibliotecaria con un loro hablador descubre que su pequeño talento oculto hace reír a toda una estación de tren, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 370,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo descubre que su pequeño talento oculto hace reír a toda una estación de tren, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 371,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto descubre que su pequeño talento oculto hace reír a toda una estación de tren, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 372,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un loro que imita alarmas del barrio compite contra la inteligencia artificial del edificio en un duelo ridículo, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 373,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una ingeniera de faros ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 374,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo encuentra un reloj que atrasa exactamente un minuto y salva personas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 375,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una ingeniera de faros halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 376,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guardia de museo escucha una melodía que solo suena en un andén abandonado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 377,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero deja libros envueltos con pistas amables en el transporte público, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 378,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves escucha una melodía que solo suena en un andén abandonado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 379,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una traductora de diarios viejos encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 380,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 381,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 382,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una periodista escolar detecta una señal imposible en el radar de una sala completamente vacía, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 383,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una violinista viajera ve una luz dorada encenderse cada martes en un faro desconectado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 384,
+    "genre": "esperanza",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una maestra de pueblo construye un pequeño refugio de lluvia en la parada del autobús, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 385,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una coleccionista de llaves descubre una puerta numerada que solo aparece cuando llueve, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 386,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas compite contra la inteligencia artificial del edificio en un duelo ridículo, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 387,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un repartidor con el gps más terco traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 388,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una abuela gamer crea un torneo amistoso de aviones de papel desde los balcones, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 389,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un guía de túneles históricos recibe una llamada desde una cabina telefónica que lleva años desconectada, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 390,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un piloto de drones de rescate detecta una señal imposible en el radar de una sala completamente vacía, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 391,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una restauradora de mapas antiguos halla un boleto de tren antiguo que aún marca la hora exacta de hoy, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 392,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una abuela gamer reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 393,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una violinista viajera halla un boleto de tren antiguo que aún marca la hora exacta de hoy, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 394,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul deja una nota anónima en un banco del parque y desata una cadena de gestos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 395,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una costurera de teatro deja libros envueltos con pistas amables en el transporte público, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 396,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada deja una nota anónima en un banco del parque y desata una cadena de gestos, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 397,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 398,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro callejero súper astuto organiza sin querer la fiesta sorpresa más grande del vecindario, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 399,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un relojero nocturno ve una luz dorada encenderse cada martes en un faro desconectado, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 400,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una bibliotecaria curiosa ve una luz dorada encenderse cada martes en un faro desconectado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 401,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un carpintero silencioso deja una nota anónima en un banco del parque y desata una cadena de gestos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 402,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un conductor de autobús musical crea un torneo amistoso de aviones de papel desde los balcones, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 403,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada deja libros envueltos con pistas amables en el transporte público, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 404,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés confunde un concurso de cocina con una feria de ciencias y gana el primer premio, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 405,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño que repara bicicletas reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 406,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un joven fotógrafo ve una luz dorada encenderse cada martes en un faro desconectado, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 407,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una astrónoma aficionada ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 408,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Una bibliotecaria con un loro hablador crea un torneo amistoso de aviones de papel desde los balcones, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 409,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos encuentra una maleta olvidada con tres llaves y un cronómetro detenido, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 410,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un operador de cámaras nocturno detecta una señal imposible en el radar de una sala completamente vacía, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 411,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mapache experto en abrir mochilas traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 412,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un operador de cámaras nocturno descubre un compartimento secreto detrás del reloj central de la estación, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 413,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno descubre un libro en la estantería cuyas páginas se escriben solas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 414,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 415,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal compite contra la inteligencia artificial del edificio en un duelo ridículo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 416,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado repara un piano abandonado en la plaza y reúne a todo el barrio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 417,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una violinista viajera recibe una carta fechada diez años en el futuro con su letra, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 418,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo nota que un cuadro del pasillo cambia un detalle cada medianoche, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 419,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un panadero jubilado guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 420,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada planta flores en grietas de una calle gris hasta transformar toda la cuadra, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 421,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro callejero súper astuto improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 422,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 423,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Un cartero de un pueblo costero descubre un libro en la estantería cuyas páginas se escriben solas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 424,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno recibe una llamada desde una cabina telefónica que lleva años desconectada, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 425,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un chef perfeccionista con un asistente torpe confunde un concurso de cocina con una feria de ciencias y gana el primer premio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 426,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un relojero nocturno halla un boleto de tren antiguo que aún marca la hora exacta de hoy, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 427,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero encuentra una brújula que no apunta al norte sino a objetos perdidos, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 428,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una pastelera creativa logra que un vecino gruñón se convierta en el mayor fan de sus recetas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 429,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guía de túneles históricos ve en la cámara cuatro cómo un autómata antiguo se mueve solo una vez al año, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 430,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un guardia de museo descubre un libro en la estantería cuyas páginas se escriben solas, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 431,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño con un cuaderno azul empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 432,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un joven fotógrafo escucha una melodía que solo suena en un andén abandonado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 433,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una violinista viajera nota que un cuadro del pasillo cambia un detalle cada medianoche, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 434,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un perro que aprendió a pedir comida por micrófono intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 435,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una astrónoma aficionada guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 436,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un archivista de una estación central detecta una señal imposible en el radar de una sala completamente vacía, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 437,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Una ingeniera de faros descubre un compartimento secreto detrás del reloj central de la estación, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 438,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco organiza un plan maestro de tres pasos solo para conseguir una galleta, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 439,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una ingeniera de faros descubre un mensaje cifrado escondido en los boletos del metro, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 440,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un corredor lesionado enseña un truco sencillo a un niño tímido que termina ganando un concurso, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 441,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una bibliotecaria con un loro hablador reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 442,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño con un cuaderno azul deja libros envueltos con pistas amables en el transporte público, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 443,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un músico callejero enseña un truco sencillo a un niño tímido que termina ganando un concurso, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 444,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una niña coleccionista de semillas organiza sin querer la fiesta sorpresa más grande del vecindario, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 445,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado planta flores en grietas de una calle gris hasta transformar toda la cuadra, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 446,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 3,
+    "topic": "Una bibliotecaria curiosa escucha una melodía que solo suena en un andén abandonado, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 447,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono organiza un plan maestro de tres pasos solo para conseguir una galleta, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 448,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un conductor de autobús musical arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 449,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un músico callejero ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 450,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una florista de esquina guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 451,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una pastelera creativa organiza sin querer la fiesta sorpresa más grande del vecindario, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 452,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un robot doméstico demasiado literal organiza un plan maestro de tres pasos solo para conseguir una galleta, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 453,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un cartero de un pueblo costero encuentra un reloj que atrasa exactamente un minuto y salva personas, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 454,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo crea un torneo amistoso de aviones de papel desde los balcones, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 455,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un corredor lesionado crea un buzón secreto de deseos cumplidos entre vecinos que nunca se hablaban, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 456,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un relojero nocturno descubre una puerta numerada que solo aparece cuando llueve, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 457,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un repartidor con el gps más terco intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 458,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un operador de cámaras nocturno encuentra una maleta olvidada con tres llaves y un cronómetro detenido, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 459,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno nota que el ascensor del edificio se detiene en un piso que no existe en los planos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 460,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un perro que aprendió a pedir comida por micrófono traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 461,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas convierte una tarde de apagón en el mejor cine al aire libre del año, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 462,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un robot doméstico demasiado literal se hace pasar por estatua decorativa para evitar que lo descubran, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 463,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos recibe una carta fechada diez años en el futuro con su letra, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 464,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Una florista de esquina ayuda a una desconocida a recuperar un objeto valioso justo antes de un viaje, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 465,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un investigador de objetos perdidos halla un cuaderno de pistas que describe exactamente su ruta de regreso a casa, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 466,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una costurera de teatro empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 467,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un conductor de autobús musical reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 468,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una costurera de teatro guarda durante años un mensaje de ánimo que regresa a sus manos cuando más lo necesita, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 469,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno descubre un compartimento secreto detrás del reloj central de la estación, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 470,
+    "genre": "misterio",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un estudiante de arquitectura nota que un cuadro del pasillo cambia un detalle cada medianoche, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 471,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un loro que imita alarmas del barrio decide tomar el control del negocio familiar justo el día de la inspección, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 472,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un jardinero de azoteas arma una búsqueda del tesoro para los niños del edificio en un día lluvioso, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 473,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una abuela gamer transforma un error de cocina en el postre favorito de toda la ciudad, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 474,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una maestra de pueblo empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 475,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Una niña coleccionista de semillas reúne a dos viejos amigos gracias a una coincidencia increíble en el mercado, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 476,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un panadero jubilado deja una nota anónima en un banco del parque y desata una cadena de gestos, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 477,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un inventor de cafeteras exageradas traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 478,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un niño con un cuaderno azul repara un piano abandonado en la plaza y reúne a todo el barrio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 479,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un pingüino curioso en una estación científica se hace pasar por estatua decorativa para evitar que lo descubran, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 480,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mago principiante al que todo le sale al revés decide tomar el control del negocio familiar justo el día de la inspección, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 481,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un niño que repara bicicletas convierte una tarde de apagón en el mejor cine al aire libre del año, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 482,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un músico callejero construye un pequeño refugio de lluvia en la parada del autobús, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 483,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un archivista de una estación central encuentra una maleta olvidada con tres llaves y un cronómetro detenido, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 484,
+    "genre": "alegria",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un abuelo inventor improvisa un concierto improvisado bajo la lluvia que se vuelve viral en el barrio, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 485,
+    "genre": "suspenso",
+    "style_system": "s1_minimalista",
+    "parts": 2,
+    "topic": "Un archivista de una estación central descubre un compartimento secreto detrás del reloj central de la estación, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 486,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un loro que imita alarmas del barrio confunde un concurso de cocina con una feria de ciencias y gana el primer premio, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 487,
+    "genre": "esperanza",
+    "style_system": "s2_3d_pixar",
+    "parts": 2,
+    "topic": "Un panadero jubilado deja libros envueltos con pistas amables en el transporte público, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 488,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un pingüino curioso en una estación científica abre una escuela secreta de modales para mascotas del vecindario, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 489,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una florista de esquina empieza a regalar dibujos en las servilletas de un café y cambia la vida de un desconocido, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 490,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un robot doméstico demasiado literal confunde un concurso de cocina con una feria de ciencias y gana el primer premio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 491,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un repartidor de último turno recibe una llamada desde una cabina telefónica que lleva años desconectada, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 492,
+    "genre": "esperanza",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una maestra de pueblo repara un piano abandonado en la plaza y reúne a todo el barrio, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 493,
+    "genre": "humor",
+    "style_system": "s2_3d_pixar",
+    "parts": 3,
+    "topic": "Un inventor de cafeteras exageradas intenta guardar un secreto sencillo pero sus gestos lo delatan en segundos, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 494,
+    "genre": "alegria",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un grupo de vecinos de un edificio viejo convierte una tarde de apagón en el mejor cine al aire libre del año, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 495,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un loro que imita alarmas del barrio se hace pasar por estatua decorativa para evitar que lo descubran, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  },
+  {
+    "id": 496,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente confunde las instrucciones y construye la máquina más absurda pero útil del mundo, pero nadie esperaba lo que había escrito en el reverso.",
+    "used": false
+  },
+  {
+    "id": 497,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Una periodista escolar encuentra una fotografía antigua del lugar donde aparece alguien idéntico a él, y la verdadera razón detrás de todo te va a dejar sin palabras.",
+    "used": false
+  },
+  {
+    "id": 498,
+    "genre": "humor",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un gato naranja que se cree gerente traduce todo de forma demasiado literal y provoca el caos más divertido en la oficina, sin imaginar que alguien más llevaba veinte años buscándolo.",
+    "used": false
+  },
+  {
+    "id": 499,
+    "genre": "suspenso",
+    "style_system": "s3_anime_ghibli",
+    "parts": 3,
+    "topic": "Un investigador de objetos perdidos descubre un compartimento secreto detrás del reloj central de la estación, pero faltaban solo sesenta segundos para que desapareciera para siempre.",
+    "used": false
+  },
+  {
+    "id": 500,
+    "genre": "misterio",
+    "style_system": "s3_anime_ghibli",
+    "parts": 2,
+    "topic": "Un mecánico de trenes antiguos encuentra un reloj que atrasa exactamente un minuto y salva personas, hasta que descubrió que el mensaje llevaba su propio apellido.",
+    "used": false
+  }
+]

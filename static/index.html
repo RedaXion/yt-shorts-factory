@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Shorts Studio — Creador Viral IA ($0)</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --panel: #131822;
+      --card: #1a2130;
+      --border: #273144;
+      --text: #eef2f8;
+      --muted: #93a1b8;
+      --accent: #f5b700;
+      --accent2: #38bdf8;
+      --ok: #22c55e;
+      --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text);
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 24px; border-bottom: 1px solid var(--border); background: #0e131c;
+    }
+    header h1 { margin: 0; font-size: 18px; letter-spacing: 0.3px; }
+    header .badge { background: rgba(245,183,0,0.16); color: var(--accent); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .layout {
+      display: grid; grid-template-columns: 300px 1fr 340px; gap: 16px;
+      padding: 16px; height: calc(100vh - 58px);
+    }
+    .panel {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px;
+    }
+    h2 { margin: 0 0 4px 0; font-size: 14px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.8px; }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    select, input, textarea {
+      width: 100%; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px;
+    }
+    textarea { resize: vertical; min-height: 54px; }
+    button {
+      background: var(--accent); color: #111; border: none; border-radius: 8px;
+      padding: 10px 14px; font-weight: 700; font-size: 13px; cursor: pointer;
+    }
+    button:hover { filter: brightness(1.06); }
+    button.secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    button.cyan { background: var(--accent2); color: #07131d; }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    .scene-card {
+      display: grid; grid-template-columns: 92px 1fr; gap: 12px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px;
+    }
+    .scene-thumb {
+      width: 92px; height: 164px; border-radius: 8px; background: #0c1018;
+      border: 1px dashed var(--border); overflow: hidden; display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 11px; text-align: center;
+    }
+    .scene-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .scene-row { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+    .scene-row select { width: auto; flex: 1; }
+    .preview-box {
+      width: 100%; aspect-ratio: 9 / 16; background: #05070b; border-radius: 12px;
+      border: 1px solid var(--border); overflow: hidden; display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 13px; text-align: center; padding: 12px;
+    }
+    .preview-box video { width: 100%; height: 100%; object-fit: contain; }
+    .status { font-size: 12px; padding: 8px 10px; border-radius: 8px; background: var(--card); color: var(--accent2); min-height: 36px; }
+    .status.err { color: #fecaca; background: rgba(239,68,68,0.18); }
+    .status.ok { color: #bbf7d0; background: rgba(34,197,94,0.16); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn { background: var(--card); color: var(--muted); border: 1px solid var(--border); padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .tab-btn.active { background: var(--accent); color: #111; border-color: var(--accent); }
+    .live-pill { font-size: 12px; color: var(--muted); background: #0e131c; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+    .live-pill strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎬 YT Shorts Studio — Flujo Viblo AI ($0)</h1>
+    <span class="badge">Cortes 2–3s • Voz Neuronal • Filtro Seguro</span>
+  </header>
+
+  <div class="layout">
+    <!-- Panel izquierdo: Configuración -->
+    <div class="panel">
+      <h2>1. Configurar Serie</h2>
+      <div>
+        <label>Género (3D para humor/alegría/esperanza • 2D para misterio/suspenso)</label>
+        <select id="genre"></select>
+      </div>
+      <div>
+        <label>Partes de la serie (para enganchar al perfil)</label>
+        <select id="parts">
+          <option value="2">2 Partes (Cliffhanger + Final)</option>
+          <option value="3">3 Partes (Trilogía viral)</option>
+        </select>
+      </div>
+      <div>
+        <label>Voz Narradora (Edge-TTS Español)</label>
+        <select id="voice"></select>
+      </div>
+      <div>
+        <label>Estilo de Subtítulos Karaoke</label>
+        <select id="caption_style"></select>
+      </div>
+      <div>
+        <label>Idea o tema opcional</label>
+        <input id="topic" placeholder="Ej: Un gato que dirige una panadería..." />
+      </div>
+      <button id="btnScript">✨ 1. Generar Guión (14–16 escenas)</button>
+      <div id="statusBox" class="status">Listo. Genera un guión o edita el proyecto actual.</div>
+    </div>
+
+    <!-- Panel central: Editor línea por línea estilo Viblo -->
+    <div class="panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <h2>2. Editor de Escenas y Consistencia</h2>
+        <div id="partTabs" class="tabs"></div>
+      </div>
+      <div id="liveConfigCenter" class="live-pill">Configuración activa: —</div>
+      <div>
+        <label>Título del Short</label>
+        <input id="epTitle" />
+      </div>
+      <div>
+        <label>Hoja de Personaje (bloquea la apariencia en todas las escenas)</label>
+        <textarea id="charSheet"></textarea>
+      </div>
+      <div id="scenesList" style="display:flex; flex-direction:column; gap:10px;"></div>
+    </div>
+
+    <!-- Panel derecho: Render y YouTube -->
+    <div class="panel">
+      <h2>3. Vista Previa 9:16 y YouTube</h2>
+      <div id="liveConfigRight" class="live-pill">Voz y subtítulos: —</div>
+      <div class="preview-box" id="previewBox">
+        Aquí aparecerá tu Short 9:16 listo para revisar antes de programar en YouTube.
+      </div>
+      <button id="btnAllImages" class="secondary">🖼️ 2. Generar Todas las Imágenes IA</button>
+      <button id="btnRender" class="cyan">🎥 3. Renderizar Short 9:16</button>
+      <button id="btnSchedule" class="secondary">📅 4. Simular Horario YouTube</button>
+    </div>
+  </div>
+
+  <script>
+    let currentProject = null;
+    let metaCache = null;
+
+    function setStatus(msg, cls = "") {
+      const el = document.getElementById("statusBox");
+      el.textContent = msg;
+      el.className = "status " + cls;
+    }
+
+    function getActiveEpisode() {
+      if (!currentProject) return null;
+      const eps = currentProject.episodes || (currentProject.episode ? [currentProject.episode] : []);
+      const idx = Math.max(0, Math.min(currentProject.active_part_index || 0, eps.length - 1));
+      return eps[idx] || null;
+    }
+
+    function syncLiveBadges() {
+      const gSel = document.getElementById("genre");
+      const vSel = document.getElementById("voice");
+      const cSel = document.getElementById("caption_style");
+      const pSel = document.getElementById("parts");
+      const gText = gSel.options[gSel.selectedIndex]?.text || gSel.value;
+      const vText = vSel.options[vSel.selectedIndex]?.text || vSel.value;
+      const cText = cSel.options[cSel.selectedIndex]?.text || cSel.value;
+      document.getElementById("liveConfigCenter").innerHTML =
+        `Estilo activo: <strong>${gText}</strong> • Serie de <strong>${pSel.value} partes</strong>`;
+      document.getElementById("liveConfigRight").innerHTML =
+        `Voz: <strong>${vText}</strong><br/>Subtítulos: <strong>${cText}</strong>`;
+      if (currentProject) {
+        currentProject.genre = gSel.value;
+        currentProject.voice = vSel.value;
+        currentProject.caption_style = cSel.value;
+      }
+    }
+
+    function collectProjectFromUI() {
+      const ep = getActiveEpisode();
+      if (!currentProject || !ep) return null;
+      currentProject.genre = document.getElementById("genre").value;
+      currentProject.voice = document.getElementById("voice").value;
+      currentProject.caption_style = document.getElementById("caption_style").value;
+      currentProject.character_sheet = document.getElementById("charSheet").value;
+      ep.title = document.getElementById("epTitle").value;
+      document.querySelectorAll(".scene-card").forEach((card, idx) => {
+        const sc = ep.scenes[idx];
+        if (!sc) return;
+        sc.narration = card.querySelector(".sc-narr").value;
+        sc.visual_prompt = card.querySelector(".sc-prompt").value;
+        sc.camera = card.querySelector(".sc-cam").value;
+      });
+      return currentProject;
+    }
+
+    function switchPart(idx) {
+      collectProjectFromUI();
+      currentProject.active_part_index = idx;
+      renderScenes();
+    }
+
+    function renderScenes() {
+      const list = document.getElementById("scenesList");
+      const tabs = document.getElementById("partTabs");
+      list.innerHTML = "";
+      tabs.innerHTML = "";
+      syncLiveBadges();
+
+      const eps = currentProject ? (currentProject.episodes || (currentProject.episode ? [currentProject.episode] : [])) : [];
+      const ep = getActiveEpisode();
+      if (!currentProject || !ep) return;
+
+      eps.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "tab-btn" + (idx === (currentProject.active_part_index || 0) ? " active" : "");
+        btn.textContent = `Parte ${item.part_number}/${eps.length}`;
+        btn.onclick = () => switchPart(idx);
+        tabs.appendChild(btn);
+      });
+
+      document.getElementById("epTitle").value = ep.title || "";
+      document.getElementById("charSheet").value = currentProject.character_sheet || "";
+
+      ep.scenes.forEach((sc) => {
+        const imgUrl = `/media/${currentProject.slug}/part_${ep.part_number}/images/scene_${String(sc.scene_number).padStart(2, "0")}.png?t=${Date.now()}`;
+        const card = document.createElement("div");
+        card.className = "scene-card";
+        card.innerHTML = `
+          <div class="scene-thumb" id="thumb-${sc.scene_number}">
+            <img src="${imgUrl}" onerror="this.remove(); this.parentElement.textContent='Escena ${sc.scene_number}'" />
+          </div>
+          <div>
+            <label>Escena ${sc.scene_number} — Narración (2–3s)</label>
+            <input class="sc-narr" value="${(sc.narration || "").replace(/"/g, "&quot;")}" />
+            <label style="margin-top:6px;">Prompt Visual (Inglés)</label>
+            <textarea class="sc-prompt">${sc.visual_prompt || ""}</textarea>
+            <div class="scene-row">
+              <select class="sc-cam">
+                <option value="zoom_in" ${sc.camera==="zoom_in"?"selected":""}>Zoom In</option>
+                <option value="zoom_out" ${sc.camera==="zoom_out"?"selected":""}>Zoom Out</option>
+                <option value="pan_left" ${sc.camera==="pan_left"?"selected":""}>Pan Izq</option>
+                <option value="pan_right" ${sc.camera==="pan_right"?"selected":""}>Pan Der</option>
+              </select>
+              <button class="secondary" onclick="regenScene(${sc.scene_number})">🔄 Regenerar escena</button>
+            </div>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      const vUrl = (currentProject.video_urls && currentProject.video_urls[String(ep.part_number)]) || currentProject.video_url;
+      if (vUrl) {
+        document.getElementById("previewBox").innerHTML = `<video controls src="${vUrl}"></video>`;
+      } else {
+        document.getElementById("previewBox").innerHTML = `Parte ${ep.part_number} lista para generar imágenes y renderizar.`;
+      }
+    }
+
+    async function regenScene(sceneNum) {
+      const proj = collectProjectFromUI();
+      setStatus(`Regenerando escena ${sceneNum} con IA...`);
+      const res = await fetch("/api/scenes/regenerate", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ project: proj, scene_number: sceneNum })
+      });
+      const data = await res.json();
+      if (!data.ok) return setStatus("Error: " + data.error, "err");
+      document.getElementById(`thumb-${sceneNum}`).innerHTML = `<img src="${data.image_url}" />`;
+      setStatus(`Escena ${sceneNum} regenerada.`, "ok");
+    }
+
+    async function init() {
+      const res = await fetch("/api/meta");
+      metaCache = await res.json();
+      const gSel = document.getElementById("genre");
+      Object.entries(metaCache.genres).forEach(([k, v]) => {
+        gSel.innerHTML += `<option value="${k}">${v.label} (${v.visual_family.toUpperCase()})</option>`;
+      });
+      const vSel = document.getElementById("voice");
+      metaCache.voices.forEach((v) => { vSel.innerHTML += `<option value="${v.id}">${v.label}</option>`; });
+      const cSel = document.getElementById("caption_style");
+      Object.entries(metaCache.caption_styles).forEach(([k, v]) => {
+        cSel.innerHTML += `<option value="${k}">${v.label}</option>`;
+      });
+
+      gSel.onchange = () => {
+        const rec = metaCache.genres[gSel.value]?.voice;
+        if (rec) vSel.value = rec;
+        syncLiveBadges();
+      };
+      vSel.onchange = syncLiveBadges;
+      cSel.onchange = syncLiveBadges;
+      document.getElementById("parts").onchange = syncLiveBadges;
+
+      if (metaCache.project && (metaCache.project.episodes || metaCache.project.episode)) {
+        currentProject = metaCache.project;
+        gSel.value = currentProject.genre || "misterio";
+        vSel.value = currentProject.voice || metaCache.voices[0].id;
+        cSel.value = currentProject.caption_style || "karaoke_gold";
+        document.getElementById("parts").value = String(currentProject.total_parts || 2);
+        renderScenes();
+      } else {
+        syncLiveBadges();
+      }
+    }
+
+    document.getElementById("btnScript").onclick = async () => {
+      const btn = document.getElementById("btnScript");
+      btn.disabled = true;
+      setStatus("Creando guión original con IA sobre tu tema (10–20s)...");
+      try {
+        const res = await fetch("/api/script", {
+          method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            genre: document.getElementById("genre").value,
+            parts: document.getElementById("parts").value,
+            voice: document.getElementById("voice").value,
+            caption_style: document.getElementById("caption_style").value,
+            topic: document.getElementById("topic").value
+          })
+        });
+        const data = await res.json();
+        if (!data.ok) return setStatus("Error: " + data.error, "err");
+        currentProject = data.project;
+        renderScenes();
+        setStatus(`¡Guión nuevo creado! "${currentProject.series_title}" (${currentProject.total_parts} partes).`, "ok");
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    document.getElementById("btnAllImages").onclick = async () => {
+      const proj = collectProjectFromUI();
+      const ep = getActiveEpisode();
+      if (!proj || !ep) return setStatus("Primero genera un guión.", "err");
+      const btn = document.getElementById("btnAllImages");
+      btn.disabled = true;
+      try {
+        const total = ep.scenes.length;
+        for (let i = 0; i < total; i++) {
+          const sc = ep.scenes[i];
+          setStatus(`Generando imagen ${i + 1}/${total} (en modo $0 tarda ~45s por imagen; van apareciendo en vivo)...`);
+          const res = await fetch("/api/scenes/regenerate", {
+            method: "POST", headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({ project: proj, scene_number: sc.scene_number, skip_existing: true })
+          });
+          const data = await res.json();
+          if (!data.ok) return setStatus(`Error en escena ${sc.scene_number}: ` + data.error, "err");
+          const thumb = document.getElementById(`thumb-${sc.scene_number}`);
+          if (thumb) thumb.innerHTML = `<img src="${data.image_url}" />`;
+        }
+        setStatus(`¡Listo! Las ${total} ilustraciones ya están cargadas. Ahora puedes hacer clic en 3. Renderizar Short.`, "ok");
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    document.getElementById("btnRender").onclick = async () => {
+      const proj = collectProjectFromUI();
+      if (!proj) return setStatus("Primero genera un guión.", "err");
+      const btn = document.getElementById("btnRender");
+      btn.disabled = true;
+      setStatus("Renderizando Short 9:16 con tu voz, subtítulos karaoke y cortes rápidos...");
+      try {
+        const res = await fetch("/api/render", {
+          method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({ project: proj })
+        });
+        const data = await res.json();
+        if (!data.ok) return setStatus("Error: " + data.error, "err");
+        const ep = getActiveEpisode();
+        currentProject.video_urls = currentProject.video_urls || {};
+        currentProject.video_urls[String(ep.part_number)] = data.video_url;
+        document.getElementById("previewBox").innerHTML = `<video controls src="${data.video_url}"></video>`;
+        setStatus(`¡Short renderizado (${data.duration}s)! Revísalo en la vista previa.`, "ok");
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    document.getElementById("btnSchedule").onclick = async () => {
+      setStatus("Calculando calendario de publicación en YouTube...");
+      const res = await fetch("/api/youtube/schedule", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({ dry_run: true })
+      });
+      const data = await res.json();
+      if (!data.ok) return setStatus("Error: " + data.error, "err");
+      setStatus("Programación lista: " + JSON.stringify(data.scheduled), "ok");
+    };
+
+    init();
+  </script>
+</body>
+</html>
