@@ -61,6 +61,12 @@ def main() -> int:
     # Comando: auth-youtube
     sub.add_parser("auth-youtube", help="Autoriza tu canal de YouTube y genera credentials/youtube_token.json sin subir videos")
 
+    # Comando: cloud-cycle (produce N candidatos + curador viral selecciona y sube el mejor en el mismo runner)
+    p_cc = sub.add_parser("cloud-cycle", help="Ciclo autónomo completo: produce candidatos, cura el más viral y lo sube a YouTube")
+    p_cc.add_argument("--candidates", type=int, default=4, help="Cantidad de candidatos a generar antes de curar")
+    p_cc.add_argument("--top", type=int, default=1, help="Cantidad de ganadores a subir a YouTube")
+    p_cc.add_argument("--dry-run", action="store_true")
+
     args = parser.parse_args()
     settings = Settings()
     db = FactoryDB()
@@ -141,6 +147,23 @@ def main() -> int:
     if args.command == "auth-youtube":
         get_youtube_service(settings)
         print(f"¡Canal autorizado! Token guardado en: {settings.youtube_token_file}")
+        return 0
+
+    if args.command == "cloud-cycle":
+        produced = []
+        for _ in range(args.candidates):
+            idea = pop_next_unused_idea()
+            res = produce_series(
+                settings=settings,
+                db=db,
+                genre=idea["genre"],
+                num_parts=idea["parts"],
+                topic_hint=idea["topic"],
+                only_part=1,
+            )
+            produced.append({"idea_id": idea["id"], "style": idea["style_system"], "rendered": res})
+        curated = curate_and_publish_best(db=db, settings=settings, top_k=args.top, dry_run=args.dry_run)
+        print(json.dumps({"produced": produced, "curated": curated}, ensure_ascii=False, indent=2))
         return 0
 
     return 1
