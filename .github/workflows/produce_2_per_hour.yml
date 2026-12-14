@@ -1,14 +1,14 @@
-name: Autonomous Viral Shorts Factory (Every 3 Hours)
+name: Autonomous Viral Shorts Factory (Every Hour — Intensive)
 
 on:
   schedule:
-    - cron: "0 */3 * * *" # Cada 3 horas, todos los días (genera 4-5 candidatos, cura el más viral y lo sube a YouTube)
+    - cron: "0 * * * *" # Cada hora, todos los días (modo intensivo: genera candidatos, cura el más viral y lo sube a YouTube)
   workflow_dispatch:
     inputs:
       candidates:
-        description: "Cantidad de Shorts candidatos a generar en este ciclo"
+        description: "Cantidad de Shorts candidatos a generar en esta hora"
         required: false
-        default: "4"
+        default: "2"
 
 permissions:
   contents: write
