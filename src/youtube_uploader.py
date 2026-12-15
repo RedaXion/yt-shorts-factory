@@ -87,8 +87,7 @@ def upload_scheduled_short(
             "defaultAudioLanguage": settings.channel_language,
         },
         "status": {
-            "privacyStatus": "private",
-            "publishAt": publish_at_utc,
+            "privacyStatus": "public",
             "selfDeclaredMadeForKids": False,
         },
     }

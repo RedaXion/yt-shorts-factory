@@ -2,7 +2,7 @@ name: YouTube Analytics Email Report (Every 6 Hours)
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # Cada 6 horas, todos los días (cámbialo a "0 23 * * *" si prefieres 1 vez al día)
+    - cron: "17 */6 * * *" # Cada 6 horas en el minuto :17 (evita congestión en :00)
   workflow_dispatch:
 
 jobs:

@@ -2,13 +2,13 @@ name: Autonomous Viral Shorts Factory (Every Hour — Intensive)
 
 on:
   schedule:
-    - cron: "0 * * * *" # Cada hora, todos los días (modo intensivo: genera candidatos, cura el más viral y lo sube a YouTube)
+    - cron: "7 * * * *" # Minuto :07 de cada hora (evita congestión de GitHub en :00 y dispara puntual)
   workflow_dispatch:
     inputs:
       candidates:
         description: "Cantidad de Shorts candidatos a generar en esta hora"
         required: false
-        default: "2"
+        default: "1"
 
 permissions:
   contents: write
@@ -46,7 +46,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           TTS_PROVIDER: edge_tts
-          COUNT: ${{ github.event.inputs.candidates || '2' }}
+          COUNT: ${{ github.event.inputs.candidates || '1' }}
         run: python main.py cloud-cycle --candidates "$COUNT" --top 1
 
       - name: Archive generated MP4s as build artifacts (2 days)
