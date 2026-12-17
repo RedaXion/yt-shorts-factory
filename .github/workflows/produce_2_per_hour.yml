@@ -1,12 +1,15 @@
-name: Autonomous Viral Shorts Factory (Every Hour — Intensive)
+name: Autonomous Viral Shorts Factory (3x Daily — YouTube + TikTok)
 
 on:
   schedule:
-    - cron: "7 * * * *" # Minuto :07 de cada hora (evita congestión de GitHub en :00 y dispara puntual)
+    # 3 disparos diarios fijos (10:12 AM, 4:12 PM y 10:12 PM hora Chile/Arg — sin throttling horario de GitHub)
+    - cron: "12 13 * * *"
+    - cron: "12 19 * * *"
+    - cron: "12 1 * * *"
   workflow_dispatch:
     inputs:
       candidates:
-        description: "Cantidad de Shorts candidatos a generar en esta hora"
+        description: "Cantidad de Shorts candidatos a generar en este ciclo"
         required: false
         default: "1"
 
@@ -37,7 +40,7 @@ jobs:
           printf '%s' "$YOUTUBE_CLIENT_SECRET_JSON" > credentials/client_secret.json
           printf '%s' "$YOUTUBE_TOKEN_JSON" > credentials/youtube_token.json
 
-      - name: Produce candidates, run Viral Curator AI & upload winner to YouTube
+      - name: Produce candidates, run Viral Curator AI & upload winner to YouTube + TikTok
         env:
           STORY_PROVIDER: ${{ secrets.STORY_PROVIDER || 'gemini' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -45,6 +48,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+          UPLOAD_POST_USER: ${{ secrets.UPLOAD_POST_USER }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
           TTS_PROVIDER: edge_tts
           COUNT: ${{ github.event.inputs.candidates || '1' }}
         run: python main.py cloud-cycle --candidates "$COUNT" --top 1

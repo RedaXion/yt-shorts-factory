@@ -523,13 +523,13 @@ Escribe SOLO la Parte {part_number} de {total_parts} de una historia del género
 {hint_line}{continuity}
 {FORBIDDEN_TOPICS_PROMPT_RULE}
 
-REQUISITOS DE DURACIÓN E INTRIGA (OBLIGATORIOS):
-- Duración objetivo: 50 a 58 segundos hablados (~145 a 175 palabras en español en total).
-- Exactamente 14 escenas rápidas (10 a 14 palabras por escena, ~3.5 a 4 segundos cada una).
+REQUISITOS DE DURACIÓN E INTRIGA (OBLIGATORIOS — DOBLE PLATAFORMA YOUTUBE SHORTS + TIKTOK REWARDS):
+- Duración objetivo: 62 a 68 segundos hablados (~175 a 205 palabras en español en total) para calificar a monetización en TikTok (>1 min) y YouTube Shorts a la vez.
+- Exactamente 16 escenas rápidas (10 a 14 palabras por escena, ~3.8 a 4.2 segundos cada una).
 - Estructura de 3 actos con intriga creciente:
   * Escenas 1-2 (Gancho irresistible): lanza un misterio, paradoja o situación imposible desde la primera palabra (sin saludos ni intros).
-  * Escenas 3-10 (Escalada y mini-giros): introduce 2 pistas inesperadas que cambian lo que el espectador creía ("Pero cuando miró de cerca...", "Lo que nadie sabía es que...").
-  * Escenas 11-14 (Clímax): {ending_rule}
+  * Escenas 3-12 (Escalada y mini-giros): introduce 3 pistas inesperadas que cambian lo que el espectador creía ("Pero cuando miró de cerca...", "Lo que nadie sabía es que...").
+  * Escenas 13-16 (Clímax): {ending_rule}
 - `character_sheet` en INGLÉS MUY CONSISTENTE (edad, cabello, ropa fija, colores exactos).
 - `visual_prompt` en INGLÉS, descriptivo y cinematográfico (15 a 24 palabras), apto para toda la familia.
 - `camera`: alterna entre "zoom_in", "zoom_out", "pan_left", "pan_right".
@@ -731,13 +731,14 @@ def generate_story_series(
             )
             last_err: Optional[Exception] = None
             part_data: Optional[Dict[str, Any]] = None
-            for _ in range(3):
+            for attempt in range(4):
                 try:
-                    if provider == "gemini":
+                    if provider == "gemini" and attempt < 2:
                         candidate = _call_gemini(prompt, settings)
-                    elif provider == "groq":
+                    elif provider == "groq" and attempt < 2:
                         candidate = _call_groq(prompt, settings)
                     else:
+                        # Respaldo automático a Pollinations si Gemini/Groq da 429/503 temporal
                         candidate = _call_pollinations_text(prompt)
                     if not candidate.get("scenes"):
                         raise ValueError("Respuesta sin escenas")
@@ -745,6 +746,7 @@ def generate_story_series(
                     break
                 except Exception as exc:
                     last_err = exc
+                    time.sleep(3)
             if not part_data:
                 raise RuntimeError(f"No se pudo generar la Parte {part_num} con {provider}: {last_err}")
 

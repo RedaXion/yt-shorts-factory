@@ -11,6 +11,7 @@ import requests
 from src.config import Settings
 from src.database import FactoryDB
 from src.safety import validate_text_safety
+from src.tiktok_uploader import upload_to_tiktok_if_configured
 from src.youtube_uploader import compute_next_publish_slots, upload_scheduled_short
 
 
@@ -171,6 +172,19 @@ def curate_and_publish_best(
             settings=settings,
         )
         db.mark_uploaded(ep["id"], info["video_id"], publish_at)
+
+        # Publicación paralela automática en TikTok (no interrumpe YouTube si TikTok falla o no está configurado)
+        try:
+            tiktok_res = upload_to_tiktok_if_configured(
+                video_path=Path(ep["video_path"]),
+                title=ep["title"],
+                description=ep["description"],
+                hashtags=hashtags,
+                dry_run=dry_run,
+            )
+        except Exception as tk_exc:
+            tiktok_res = {"status": "error", "error": str(tk_exc)}
+
         published.append(
             {
                 "episode_id": ep["id"],
@@ -179,6 +193,7 @@ def curate_and_publish_best(
                 "reason": reason,
                 "youtube_url": info["url"],
                 "publish_at": publish_at,
+                "tiktok": tiktok_res,
             }
         )
 
